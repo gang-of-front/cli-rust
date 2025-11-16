@@ -1,0 +1,25 @@
+# Configuração do cargo-watch
+# Este arquivo permite personalizar o comportamento do cargo watch
+
+[watch]
+# Arquivos e diretórios a serem ignorados
+ignore = [
+    "target/**",
+    ".git/**",
+    "**/*.swp",
+    "**/*.swo",
+    "**/*~",
+    ".DS_Store",
+]
+
+# Comando padrão a executar quando há mudanças
+# Você pode sobrescrever isso na linha de comando
+# run = ["run"]
+
+# Se deve limpar a tela antes de executar
+# clear = true
+
+# Delay em milissegundos antes de executar após uma mudança
+# Útil para evitar múltiplas execuções quando salvando vários arquivos
+# delay = 500
+

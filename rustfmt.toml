@@ -1,0 +1,31 @@
+# Configuração do rustfmt (formatador de código Rust)
+# Seguindo as convenções oficiais do Rust Style Guide
+
+# Indentação: usar ESPAÇOS (não tabs) - convenção padrão do Rust
+hard_tabs = false
+tab_spaces = 4  # 4 espaços por nível de indentação (padrão do Rust)
+
+# Largura máxima da linha (padrão recomendado: 100 caracteres)
+# Você pode ajustar para 80 se preferir
+max_width = 80
+
+# Quebrar strings longas
+# (padrão: false)
+# break_string_literals = true
+
+# Espaçamento em torno de operadores binários
+# (padrão: true)
+# spaces_around_ranges = true
+
+# Formatação de comentários
+# (padrão: true)
+# format_code_in_doc_comments = true
+
+# Formatação de macros
+# (padrão: false)
+# format_macro_matchers = true
+
+# Ordenação de imports
+# (padrão: false)
+# reorder_imports = true
+
